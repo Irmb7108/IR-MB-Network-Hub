@@ -1,0 +1,59 @@
+# IR-MB // NETWORK HUB
+# RED PROTOCOL EDITION
+
+# Build outputs
+/dist/
+/build/
+*.plasmoid
+*.sha256
+*.zip
+*.tar.gz
+
+# Editors
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.directory
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.old
+*.orig
+*.before-fix
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local development scripts
+/patch_*.py
+/patch_*.py.*
+/prepare_github_release.py
+/prepare_github_release.py.*
+
+# Local release notes
+/RELEASE_NOTES.md
+
+# Private configuration
+.env
+.env.*
+secrets/
+backups/
+*.pem
+*.key
+credentials*
+
+# Local screenshot workspace
+/screenshots/*
+!/screenshots/preview.png
+!/screenshots/desktop.png
+
+# Local repair scripts
+/repair_release.py
+/repair_*.py
